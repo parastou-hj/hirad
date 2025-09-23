@@ -69,20 +69,20 @@
         }
 
         .header-title {
-            font-size: 3.5rem;
+            font-size: 3.em;
             font-weight: bold;
             margin-bottom: 20px;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
         }
 
         .header-subtitle {
-            font-size: 1.5rem;
+            font-size: 1.5em;
             opacity: 0.9;
             margin-bottom: 30px;
         }
 
         .header-tagline {
-            font-size: 1.2rem;
+            font-size: 1.2em;
             background: rgba(255, 255, 255, 0.1);
             backdrop-filter: blur(10px);
             padding: 15px 30px;
@@ -101,7 +101,7 @@
         }
 
         .section-title {
-            font-size: 2.5rem;
+            font-size: 2em;
             color: var(--primary-color);
             text-align: center;
             margin-bottom: 50px;
@@ -126,7 +126,7 @@
         }
 
         .intro-text {
-            font-size: 1.3rem;
+            font-size: 1.3em;
             line-height: 2;
             text-align: justify;
             color: #555;
@@ -146,7 +146,7 @@
         }
 
         .specialty-title {
-            font-size: 2rem;
+            font-size: 2em;
             color: var(--primary-color);
             text-align: center;
             margin-bottom: 30px;
@@ -154,7 +154,7 @@
         }
 
         .specialty-text {
-            font-size: 1.2rem;
+            font-size: 1.2em;
             line-height: 2;
             text-align: justify;
             color: #666;
@@ -201,7 +201,7 @@
         }
 
         .feature-title {
-            font-size: 1.5rem;
+            font-size: 1.5em;
             font-weight: bold;
             color: var(--black-back);
             margin-bottom: 15px;
@@ -238,7 +238,7 @@
         }
 
         .industrial-intro {
-            font-size: 1.3rem;
+            font-size: 1.3em;
             line-height: 2;
             text-align: justify;
             margin-bottom: 40px;
@@ -259,14 +259,14 @@
         }
 
         .advantage-number {
-            font-size: 2rem;
+            font-size: 2em;
             font-weight: bold;
             color: var(--primary-color);
             margin-bottom: 15px;
         }
 
         .advantage-title {
-            font-size: 1.2rem;
+            font-size: 1.2em;
             font-weight: bold;
             margin-bottom: 10px;
         }
@@ -305,13 +305,13 @@
         }
 
         .product-icon {
-            font-size: 2.5rem;
+            font-size: 2.5em;
             color: var(--primary-color);
             margin-bottom: 20px;
         }
 
         .product-name {
-            font-size: 1.3rem;
+            font-size: 1.3em;
             font-weight: bold;
             color: var(--black-back);
             margin-bottom: 15px;
@@ -319,7 +319,7 @@
 
         .product-description {
             color: #666;
-            font-size: 0.95rem;
+            font-size: 0.95em;
         }
         /* Customer Testimonial Section */
         .testimonial-section {
@@ -332,7 +332,7 @@
         }
 
         .testimonial-text {
-            font-size: 1.3rem;
+            font-size: 1.3em;
             line-height: 2;
             color: #555;
             margin-bottom: 30px;
@@ -340,7 +340,7 @@
         }
 
         .highlight-stat {
-            font-size: 3rem;
+            font-size: 2em;
             font-weight: bold;
             color: var(--primary-color);
             margin: 20px;
@@ -373,7 +373,7 @@
         }
 
         .mission-text {
-            font-size: 1.4rem;
+            font-size: 1.4em;
             line-height: 2;
             max-width: 900px;
             margin: 0 auto;
@@ -391,7 +391,7 @@
         }
 
         .contact-text {
-            font-size: 1.3rem;
+            font-size: 1.3em;
             line-height: 2;
             margin-bottom: 40px;
             text-align: justify;
@@ -412,13 +412,13 @@
         }
 
         .contact-icon {
-            font-size: 2.5rem;
+            font-size: 2.5em;
             color: var(--primary-color);
             margin-bottom: 20px;
         }
 
         .contact-title {
-            font-size: 1.3rem;
+            font-size: 1.3em;
             font-weight: bold;
             margin-bottom: 15px;
         }
@@ -443,20 +443,41 @@
 
         /* Responsive Design */
         @media (max-width: 768px) {
+            .advantage-item{
+                display: flex;
+                align-items: center;
+            }
+            .advantage-number{
+                margin-bottom: 0;
+                margin-left: 15px;
+            }
+            .feature-card {
+        display: flex
+;
+        padding: 20px 15px;
+    }
+            .feature-icon {
+    font-size: 3rem;
+    margin-bottom: 0px;
+    display: flex
+;
+    align-items: center;
+    margin-left: 10px;
+}
             .container {
                 padding: 0 15px;
             }
 
             .header-title {
-                font-size: 2.5rem;
+                font-size: 2.5em;
             }
 
             .header-subtitle {
-                font-size: 1.2rem;
+                font-size: 1.2em;
             }
 
             .section-title {
-                font-size: 2rem;
+                font-size: 2em;
             }
 
             .about-content {
@@ -492,12 +513,12 @@
             }
 
             .specialty-title {
-                font-size: 1.5rem;
+                font-size: 1.5em;
             }
 
             .specialty-text,
             .intro-text {
-                font-size: 1.1rem;
+                font-size: 1.1em;
             }
 
             .features-list {
@@ -507,15 +528,15 @@
 
         @media (max-width: 480px) {
             .header-title {
-                font-size: 2rem;
+                font-size: 2em;
             }
 
             .header-subtitle {
-                font-size: 1rem;
+                font-size: 1em;
             }
 
             .section-title {
-                font-size: 1.5rem;
+                font-size: 1.5em;
             }
 
             .specialty-title {
@@ -524,11 +545,11 @@
 
             .intro-text,
             .specialty-text {
-                font-size: 1rem;
+                font-size: 1em;
             }
 
             .feature-title {
-                font-size: 1.1rem;
+                font-size: 1.1em;
             }
         }
 
@@ -605,69 +626,83 @@
                         <div class="feature-icon">
                             <i class="fas fa-cogs"></i>
                         </div>
-                        <h3 class="feature-title">تجربه عملیاتی گسترده</h3>
+                        <div>
+                            <h3 class="feature-title">تجربه عملیاتی گسترده</h3>
                         <p class="feature-description">
                             اجرای پروژه‌های مختلف در اقلیم‌های مختلف ایران، از سردترین مناطق تا شرجی‌ترین و گرم‌ترین مناطق، برای فضاهای مسکونی، تجاری، ویلایی و سازمانی.
                         </p>
+                        </div>
                     </div>
                     
                     <div class="feature-card">
                         <div class="feature-icon">
                             <i class="fas fa-award"></i>
                         </div>
+                       <div>
                         <h3 class="feature-title">تولید صنعتی با کیفیت ممتاز</h3>
                         <p class="feature-description">
                             استفاده از متریال درجه یک، فناوری برش دقیق لیزری و پوشش کوره‌ای الکترواستاتیک ضد زنگ و مقاوم در برابر نور.
                         </p>
+                       </div>
                     </div>
                     
                     <div class="feature-card">
                         <div class="feature-icon">
                             <i class="fas fa-drafting-compass"></i>
                         </div>
+                      <div>
                         <h3 class="feature-title">طراحی سفارشی</h3>
                         <p class="feature-description">
                             هر پروژه بر اساس موقعیت، سبک معماری، سلیقه و بودجه مشتری طراحی و اجرا می‌شود.
                         </p>
+                      </div>
                     </div>
                     
                     <div class="feature-card">
                         <div class="feature-icon">
                             <i class="fas fa-clock"></i>
                         </div>
+                       <div>
                         <h3 class="feature-title">زمان بندی دقیق</h3>
                         <p class="feature-description">
                             تعهد به تحویل به موقع پروژه‌ها، با نصب سریع و بدون تخریب با کمترین مزاحمت.
                         </p>
+                       </div>
                     </div>
                     
                     <div class="feature-card">
                         <div class="feature-icon">
                             <i class="fas fa-shield-alt"></i>
                         </div>
+                       <div>
                         <h3 class="feature-title">گارانتی و خدمات پس از فروش</h3>
                         <p class="feature-description">
                             کلیه محصولات گروه صنعتی هیراد دارای ضمانت کیفیت و گارانتی طول عمر هستند.
                         </p>
+                       </div>
                     </div>
                     
                     <div class="feature-card">
                         <div class="feature-icon">
                             <i class="fas fa-headset"></i>
                         </div>
+                       <div>
                         <h3 class="feature-title">مشاوره رایگان</h3>
                         <p class="feature-description">
                             کارشناسان مجموعه از اولین تماس تا لحظه نصب و حتی پس از آن، در کنار شما هستند.
                         </p>
+                       </div>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">
                             <i class="fas fa-basket"></i>
                         </div>
+                       <div>
                         <h3 class="feature-title">قابلیت سفارش آنلاین</h3>
                         <p class="feature-description">
                             شما می‌توانید به سادگی از طریق سایت و واتساپ با مشاورین و کارشناسان مجموعه در ارتباط باشید و پروژه خود را ثبت نمایید، تمامی پیگیری‌ها از ثبت، دریافت مدل‌های اجرا شده تا طراحی و مراحل نصب به صورت غیر حضوری قابل ارائه است.
                         </p>
+                       </div>
                     </div>
                 </div>
             </section>
@@ -684,34 +719,42 @@
                         <div class="advantages-list">
                             <div class="advantage-item">
                                 <div class="advantage-number">1</div>
+                               <div>
                                 <h3 class="advantage-title">سرعت اجرا در محل</h3>
                                 <p class="advantage-text">
                                     به دلیل پیش ساخته بودن اجزا، عملیات نصب در محل پروژه با سرعت بالا و در کمترین زمان انجام می‌شود.
                                 </p>
+                               </div>
                             </div>
                             
                             <div class="advantage-item">
                                 <div class="advantage-number">2</div>
+                               <div>
                                 <h3 class="advantage-title">حداقل مزاحمت محیطی</h3>
                                 <p class="advantage-text">
                                     بر خلاف ساخت سنتی نیازی به عملیات سنگین، جوشکاری و سر و صدای زیاد در محل نصب پروژه نیست.
                                 </p>
+                               </div>
                             </div>
                             
                             <div class="advantage-item">
                                 <div class="advantage-number">3</div>
+                              <div>
                                 <h3 class="advantage-title">کنترل کامل کیفیت</h3>
                                 <p class="advantage-text">
                                     به دلیل تولید تمامی قطعات در شرایط کاملا کنترل شده و با دستگاه‌های دقیق، خطای انسانی به حداقل رسیده و استانداردسازی کار ارتقا می‌یابد.
                                 </p>
+                              </div>
                             </div>
                             
                             <div class="advantage-item">
                                 <div class="advantage-number">4</div>
+                              <div>
                                 <h3 class="advantage-title">افزایش ایمنی محل پروژه</h3>
                                 <p class="advantage-text">
                                     با حذف فعالیت‌های ساختمانی در محل، ضمن افزایش سرعت اجرا، ایمنی افراد افزایش می‌یابد.
                                 </p>
+                              </div>
                             </div>
                         </div>
                     </div>
